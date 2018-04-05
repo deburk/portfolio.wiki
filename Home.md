@@ -29,12 +29,15 @@ References
   `CSS`
   `Python`
   `Javascript - Version ES6`
+  `jQuery`
 
 ## Topics
   `Progressive Web Apps`
   `Service Workers`
   `IndexedDB`
   `Cache API`
+  `Express.js`
+  `Socket.IO`
   `Apple iOS`
   `Xcode`
   `Node.js`
